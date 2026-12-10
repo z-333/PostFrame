@@ -9,6 +9,10 @@ Install on macOS
 3. macOS may require first-launch approval for the locally signed build. If it blocks the first launch, verify where you obtained the app. For a copy you trust, check System Settings → Privacy & Security for an Open Anyway option for PostFrame.
 PostFrame 1.4 requires an Apple Silicon Mac and macOS 14 Sonoma or later. The Windows binary is For Microsoft Windows 11.  It runs without an internet connection and does not require a separate runtime or account.
 
+Install on Windows
+
+The executable file can be directly run in any folder.
+
 How to use PostFrame
 
 1. Add your photos
