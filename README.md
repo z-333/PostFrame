@@ -2,11 +2,13 @@ PostFrame
 Photo resizer for social media.
 
 PostFrame is a standalone macOS app for preparing photos for social media. It includes Instagram presets for posts, carousels, Stories, Reels covers, and profile pictures, plus custom pixel dimensions for other layouts. You can preview the framing, apply the same settings to a batch, and export as JPG, PNG, or WebP. Photos are processed on your Mac, and the app writes new image files without modifying your source photos.
+
 Install on macOS
 1. Drag PostFrame.app into your Applications folder for quick access from Finder or Spotlight. If you downloaded PostFrame-macOS.zip, double-click the ZIP in Finder to extract the app first.
 2. Open Applications in Finder and double-click PostFrame.
 3. macOS may require first-launch approval for the locally signed build. If it blocks the first launch, verify where you obtained the app. For a copy you trust, check System Settings → Privacy & Security for an Open Anyway option for PostFrame.
 PostFrame 1.4 requires an Apple Silicon Mac and macOS 14 Sonoma or later. The Windows binary is For Microsoft Windows 11.  It runs without an internet connection and does not require a separate runtime or account.
+
 How to use PostFrame
 1. Add your photos
 - Drag one or more image files from Finder onto the PostFrame window. You can also click Add Photos… or press ⌘O, then select the files in the macOS file picker.
@@ -74,10 +76,12 @@ To turn a group of full-resolution photos into portrait JPGs with no cropping:
 3. Choose JPG under File Export Format and select White or Black for any padding.
 4. Click through the Framed previews and check the filename shown under File naming.
 5. Export the batch to a folder or ZIP. A photo named street.tiff will export as street-IG-portrait-1080x1350.jpg.
+
 Troubleshooting
 - A photo won’t import. Check that the source opens in Preview or your camera software. For a RAW format your Mac cannot open, export it from your photo editor as TIFF, PNG, or JPG and import that copy into PostFrame.
 - The export button is disabled. Add at least one readable photo, enter a width and height within the supported range, and wait for any current import or export to finish.
 - The export dimensions differ from the preset. Turn off Maintain original aspect ratio and use Fit to keep the full photo inside a fixed-size frame.
 - The background is white even though I picked Transparent. JPG uses white for transparent areas. Choose PNG or WebP to retain transparency.
+
 Disclaimer
 PostFrame is provided as is, without warranties of any kind. Using this software is at your own risk. Keep backups of important originals and verify exported files before relying on them for publication, delivery, or archival use. The author is not responsible for any loss or damage arising from use of the software.
