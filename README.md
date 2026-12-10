@@ -6,7 +6,7 @@ Install on macOS
 1. Drag PostFrame.app into your Applications folder for quick access from Finder or Spotlight. If you downloaded PostFrame-macOS.zip, double-click the ZIP in Finder to extract the app first.
 2. Open Applications in Finder and double-click PostFrame.
 3. macOS may require first-launch approval for the locally signed build. If it blocks the first launch, verify where you obtained the app. For a copy you trust, check System Settings → Privacy & Security for an Open Anyway option for PostFrame.
-PostFrame 1.4 requires an Apple Silicon Mac and macOS 14 Sonoma or later. It runs without an internet connection and does not require a separate runtime or account.
+PostFrame 1.4 requires an Apple Silicon Mac and macOS 14 Sonoma or later. The Windows binary is For Microsoft Windows 11.  It runs without an internet connection and does not require a separate runtime or account.
 How to use PostFrame
 1. Add your photos
 - Drag one or more image files from Finder onto the PostFrame window. You can also click Add Photos… or press ⌘O, then select the files in the macOS file picker.
